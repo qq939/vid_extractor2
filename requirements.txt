@@ -1,0 +1,8 @@
+yt-dlp
+ultralytics
+requests
+beautifulsoup4
+openai
+pytest
+pytest-timeout
+Pillow

@@ -1,0 +1,6 @@
+参考：https://github.com/JefferyHcool/BiliNote.git
+下载工具：https://github.com/soimort/you-get
+大模型base_url要和下面的仓库保持一致：https://github.com/qq939/teacher2.git
+https://github.com/ultralytics/ultralytics
+https://github.com/openai/openai-python
+https://github.com/SocialSisterYi/bilibili-API-collect
