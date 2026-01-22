@@ -6,3 +6,8 @@ openai
 pytest
 pytest-timeout
 Pillow
+imageio-ffmpeg
+numpy<2.0.0
+langchain-openai
+langchain
+python-dotenv
