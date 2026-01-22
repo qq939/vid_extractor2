@@ -4,3 +4,5 @@
 .trae
 .venv
 yolo*
+test*
+__pycache__
